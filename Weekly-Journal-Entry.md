@@ -26,10 +26,10 @@ I have completed my Flappy Bird clone assignment a few takeaways:
 Problems I had with flappy bird:
 - The UI is still a bit complex to me but I do understand core functions and how scripts work
 - Assets were hard to deal with (I took pictures from Google and tried to add it in Unity) 
-   > ~ The pipe asset was a bit of a nightmare to bug test especially with no unity experience
-   > ~ I tried to widen, shorten and manipulate the asset in order to make the game playable
-   > ~ I found out that I had one of the codes wrong in pipe spawner script with "float highestPoint = transform.position.y + heightOffset;"  My code was "float highestPoint = transform.position.x + heightOffset;" 
-   > ~ The small error was the x and y in tranform.position.x. I understand why now as I was confused as to why pipes were rendering off screen until now 
+   ~ The pipe asset was a bit of a nightmare to bug test especially with no unity experience
+   ~ I tried to widen, shorten and manipulate the asset in order to make the game playable
+   ~ I found out that I had one of the codes wrong in pipe spawner script with "float highestPoint = transform.position.y + heightOffset;"  My code was "float highestPoint = transform.position.x + heightOffset;" 
+   ~ The small error was the x and y in tranform.position.x. I understand why now as I was confused as to why pipes were rendering off screen until now 
 - With the error/bug I had, I now know the importance of looking back at the code, even small details make a difference!
 
 continued next week...
