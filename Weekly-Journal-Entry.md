@@ -33,5 +33,12 @@ Problems I had with flappy bird:
 - The small error was the x and y in tranform.position.x. I understand why now as I was confused as to why pipes were rendering off screen until now 
 - With the error/bug I had, I now know the importance of looking back at the code, even small details make a difference!
 
-continued next week...
+Brainstorming on what I should do:
+- Focus on creating a simple map where you explore different rooms and may find collectibles
+- Adding enemy AI is something I should look into (as well as combat)
+- I'm looking for many different types of free assets from Unity store and Itch.io
+- I'm also looking for tutorial YouTube videos which can help me
+- Here's one video I may utilize for the entire project: https://www.youtube.com/watch?v=wJb_NJ1x8XE&list=PLyVF7UrIzKrl1eEipJGd-w9U3ssq5qKPq
+
+More continued next week...
 
