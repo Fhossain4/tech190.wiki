@@ -40,5 +40,27 @@ Brainstorming on what I should do:
 - I'm also looking for tutorial YouTube videos which can help me
 - Here's one video I may utilize for the entire project: https://www.youtube.com/watch?v=wJb_NJ1x8XE&list=PLyVF7UrIzKrl1eEipJGd-w9U3ssq5qKPq
 
-More continued next week...
+Week #3- 
+MIDTERM WEEK
+
+Decided I should ultimately create a game that was feasible given the time
+- Moved to creating a fighting game genre
+- Don't want to over complicate on mechanics 
+- Did some research and I am following a YouTube video
+
+Prototyping:
+- Started on the project with a basic UI interface start screen 
+- Went to another scene and added assets from the Unity Store
+- Added a solid ground where characters can walk on. Used a Box Collider on this rectangle (without it, characters will fall through)
+- Created a simple character with both a box collider (so it can walk on the ground) and a rigid body 2d (so it has physics added and can move) 
+- Did a simple walk script so the character can move left, right, or jump on the ground 
+
+
+Further Prototyping (later in the week):
+- Decided to do a sizeable amount of work this week
+- First thing I did was add a health script onto a "dummy character"
+- This script gave the dummy character 100 health and when attacked by character, it will lose 5 health
+- In order to make this work, I made a game object within the player called punch and kick (both had special sprites) and added box colliders onto their attacks 
+- What this essentially meant is that everytime I press J or K respectively to do the animation, anytime the boxes are within the enemy characters actual box collider itself, it will do damage (otherwise known as a hitbox!) 
+- Basically, have the basic foundations of a fighting game done, and all that's left is UI, which will be done later this week.
 
