@@ -64,3 +64,20 @@ Further Prototyping (later in the week):
 - What this essentially meant is that everytime I press J or K respectively to do the animation, anytime the boxes are within the enemy characters actual box collider itself, it will do damage (otherwise known as a hitbox!) 
 - Basically, have the basic foundations of a fighting game done, and all that's left is UI, which will be done later this week.
 
+
+Week #4- 
+This week was just prototyping my game the best I could. 
+
+What I've accomplished:
+- AI enemy that will close the distance to you and attack you
+- Round Manager: Once one player hits 0 health they will be knocked out and the player still alive wins the round. It's the best of 3 so the first player to win 2 rounds, wins the match
+- Implemented UI elements such as health bar and text for the round count. 
+
+Problems I've had:
+- AI was annoying to develop for, it constantly closed the distance to me but never attacked me. 
+- It took me 30 minutes to troubleshoot only to find out I forgot to add a variable in which once it's close to me (like 2.5f away) it will then start attacking. 
+- It finally worked but the AI took me nearly 1 hour and 30 minutes to code and troubleshoot for
+
+- Round Manager after the end of a round continued counting the rounds (it would show round 381 instead of round 2). 
+- I found out, I needed to add a bool variable that will stop the counting and only increment the round win by 1 instead of constantly incrementing. 
+- I still need to fix the reset code as the health only resets but the positions of the characters don't. 
