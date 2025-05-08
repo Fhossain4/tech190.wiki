@@ -81,3 +81,24 @@ Problems I've had:
 - Round Manager after the end of a round continued counting the rounds (it would show round 381 instead of round 2). 
 - I found out, I needed to add a bool variable that will stop the counting and only increment the round win by 1 instead of constantly incrementing. 
 - I still need to fix the reset code as the health only resets but the positions of the characters don't. 
+
+Week #5- 
+This week is prototype week. 
+
+I basically did a lot of the backend stuff with my game this week
+
+What I accomplished-
+-Finished UI
+-Added Music
+-Finished Character and Stage Select Screens
+-Added Controls menu (very basic) 
+
+Problems I had- 
+-Took me a while to understand how UI functioned and how to transition to different scenes
+-I looked at a tutorial and saw that you can call upon different scenes pretty easily with this line: SceneManager.LoadScene("CharacterSelectScene");
+-With that knowledge, I separated the game into 4 scenes: 1 is main screen, 2 is character select, 3 is stage select, and finally 4 is level
+-I used a system where if you press a button, the game will remember which button you pressed with an int value. With the int value, you can change the stage or character. 
+-UI was very complex to deal with but now I understand how to work around it
+-Trying to add backgrounds to the menu's required a "Panel" game object
+
+Overall: I am done with the game and it is finished for presentation this week. Next week is the final week and I will add anything necessary until then. Beyond that, it would be time to finalize the GDD. 
