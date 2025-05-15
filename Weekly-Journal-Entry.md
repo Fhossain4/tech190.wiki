@@ -102,3 +102,21 @@ Problems I had-
 -Trying to add backgrounds to the menu's required a "Panel" game object
 
 Overall: I am done with the game and it is finished for presentation this week. Next week is the final week and I will add anything necessary until then. Beyond that, it would be time to finalize the GDD. 
+
+
+Week #6 (FINALS WEEK)-
+I finished up everything and worked on the GDD for the most part this week. 
+
+However, I did add a timer into the game code. 
+- The timer is 60 seconds and resets after every round completion
+- Once timer is equal to zero, it counts as a draw and no one wins that round
+- Pretty basic, but I wanted to add it before the end for presentation
+
+What I learned from this class: 
+- Developing a game is hard but its fun
+- The progress I made on a 4 week game is impressive and shows I can do much more
+- I plan on making different games maybe with different engines such as Unreal Engine 
+- Unity sometimes is weirdly user friendly and sometimes confusing 
+- Making a story for a game is challenging but I enjoy the narrative aspect 
+- I understand how developers feel with time constrained deadlines
+
